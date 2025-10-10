@@ -1,0 +1,37 @@
+nav {
+  width: 80rem;
+
+  border-bottom: 1px solid var(--stroke-color);
+
+  & ul {
+    width: 100%;
+
+    padding-inline: 1rem;
+
+    flex-wrap: nowrap;
+    gap: 2rem;
+
+    overflow-x: hidden;
+
+    & a {
+      font-size: var(--span-size);
+      line-height: var(--span-line-height);
+      font-weight: var(--span-weight);
+      color: var(--text-color-secondary);
+
+      &:hover {
+        color: var(--brand-color-light);
+      }
+    }
+  }
+}
+
+@media (width >= 80em) {
+  nav {
+    & ul {
+      padding-inline: 2rem;
+
+      justify-content: space-between;
+    }
+  }
+}

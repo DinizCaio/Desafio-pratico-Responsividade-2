@@ -1,10 +1,52 @@
 <!DOCTYPE html>
 <html lang="pt-br">
   <head>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Portal de notícias</title>
+    <title>Desafio prático - Responsividade - Portal de notícias</title>
     <link rel="stylesheet" href="styles/index.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
   </head>
-  <body></body>
+  <body>
+    <header>
+      <div class="container flex items-center">
+        <a href="#menu" class="flex gap-0.5 items-center">
+          <img src="assets/icons/menu-icon.svg" alt="Ícone de Menu" />
+
+          <p class="desktop-only">Menu</p>
+        </a>
+
+        <img src="assets/icons/logo.svg" alt="Logo Tech News" />
+
+        <a href="#" class="flex gap-0.5 items-center">
+          <p class="desktop-only">Buscar</p>
+
+          <img src="assets/icons/search-icon.svg" alt="Ícone de Buscar" />
+        </a>
+      </div>
+    </header>
+
+    <nav>
+      <ul role="list" id="menu" class="flex py-0.875">
+        <li><a href="#">Inteligência Artificial</a></li>
+
+        <li><a href="#">Blockchain</a></li>
+
+        <li><a href="#">Hologramas</a></li>
+
+        <li><a href="#">Internet</a></li>
+
+        <li><a href="#">Vestíveis</a></li>
+
+        <li><a href="#">Realidade Aumentada</a></li>
+
+        <li><a href="#">Realidade Virtual</a></li>
+      </ul>
+    </nav>
+  </body>
 </html>

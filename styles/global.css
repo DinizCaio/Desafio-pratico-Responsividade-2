@@ -1,0 +1,10 @@
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color-primary);
+
+  font-family: var(--font-family);
+}
+
+img {
+  max-width: 100%;
+}

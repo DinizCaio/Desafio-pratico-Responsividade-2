@@ -1,0 +1,35 @@
+header {
+  border-bottom: 1px solid var(--stroke-color);
+
+  & .container {
+    justify-content: space-between;
+
+    & > img {
+      width: 6.25rem;
+      height: 1.25rem;
+
+      margin-block: 1rem;
+    }
+  }
+}
+
+@media (width >= 80em) {
+  header {
+    & .container {
+      & > img {
+        width: 10rem;
+        height: 2rem;
+
+        margin-block: 1.25rem;
+      }
+
+      & .desktop-only {
+        font-size: var(--heading2-size);
+        line-height: var(--heading2-line-height);
+        font-weight: 700;
+        color: var(--text-color-primary);
+        font-family: var(--font-family);
+      }
+    }
+  }
+}
