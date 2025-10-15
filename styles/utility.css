@@ -47,6 +47,19 @@
   padding-block: 1rem;
 }
 
+.tag {
+  padding: 0.25rem 0.5rem;
+
+  border-radius: 0.25rem;
+
+  background-color: var(--brand-color-dark);
+
+  font: 500 0.625rem/0.75rem var(--font-family);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--text-colot-primary);
+}
+
 @media (width >= 80em) {
   .container {
     max-width: 76rem;
