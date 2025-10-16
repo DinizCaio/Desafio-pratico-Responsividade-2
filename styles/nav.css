@@ -3,6 +3,8 @@ nav {
 
   border-bottom: 1px solid var(--stroke-color);
 
+  overflow: hidden;
+
   & ul {
     width: 100%;
 

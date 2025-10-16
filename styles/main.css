@@ -1,5 +1,5 @@
 #featured {
-  padding-block: 16px 32px;
+  padding-block: 1rem 2rem;
 
   & figure {
     border-radius: 0.25rem;
@@ -74,6 +74,237 @@
   }
 }
 
+#weekly {
+  border-top: 1px solid var(--stroke-color);
+  padding-block: 0.75rem 3.5rem;
+
+  & header {
+    border: none;
+    justify-content: space-between;
+
+    padding-bottom: 1.5rem;
+
+    font-family: var(--font-family);
+    font-size: var(--heading3-size);
+    line-height: var(--span-line-height);
+    font-weight: var(--span-weight);
+    color: var(--text-color-secondary);
+
+    & h3 {
+      font-family: var(--font-family);
+      font-size: var(--heading3-size);
+      line-height: var(--span-line-height);
+      font-weight: var(--span-weight);
+      color: var(--text-color-secondary);
+    }
+
+    & > div {
+      & svg {
+        padding-left: 0.25rem;
+        width: 1rem;
+        height: 1rem;
+
+        padding-top: 0.25rem;
+      }
+
+      & :hover {
+        color: var(--brand-color-light);
+      }
+    }
+  }
+
+  & > div {
+    flex-direction: column;
+    gap: 2rem;
+  }
+
+  & .card {
+    flex-direction: column;
+    & > div {
+      position: relative;
+
+      & span {
+        position: absolute;
+        top: 0.5rem;
+        left: 0.5rem;
+      }
+    }
+
+    & h2 {
+      font-size: var(--heading2-size);
+      font-weight: var(--heading2-weight);
+      line-height: var(--heading2-line-height);
+      font-family: var(--font-family);
+      color: var(--text-color-primary);
+    }
+  }
+}
+
+#ia {
+  border-top: 1px solid var(--stroke-color);
+  padding-top: 0.75rem;
+
+  & header {
+    justify-content: space-between;
+
+    border: none;
+    padding-bottom: 1.5rem;
+
+    font-family: var(--font-family);
+    font-size: var(--heading3-size);
+    line-height: var(--span-line-height);
+    font-weight: var(--span-weight);
+    color: var(--text-color-secondary);
+
+    & h3 {
+      font-family: var(--font-family);
+      font-size: var(--heading3-size);
+      line-height: var(--span-line-height);
+      font-weight: var(--span-weight);
+      color: var(--text-color-secondary);
+    }
+
+    & > div {
+      & svg {
+        padding-left: 0.25rem;
+        width: 1rem;
+        height: 1rem;
+
+        padding-top: 0.25rem;
+      }
+
+      & :hover {
+        color: var(--brand-color-light);
+      }
+    }
+  }
+
+  & .box {
+    flex-direction: column;
+
+    & article {
+      position: relative;
+
+      & img {
+        position: absolute;
+        top: 0;
+        left: 0;
+
+        width: 5rem;
+        height: 5rem;
+      }
+
+      & .right {
+        padding-left: 6rem;
+
+        flex-direction: column;
+
+        & .tag {
+          width: 9.5rem;
+        }
+
+        & h2 {
+          font-size: var(--heading2-size);
+          font-weight: var(--heading2-weight);
+          line-height: var(--heading2-line-height);
+          font-family: var(--font-family);
+          color: var(--text-color-primary);
+
+          padding-block: 0.5rem 0.25rem;
+
+          overflow: hidden;
+          display: -webkit-box;
+          -webkit-line-clamp: 2;
+          -webkit-box-orient: vertical;
+        }
+
+        & p {
+          font-size: var(--paragraph-size);
+          font-weight: var(--paragraph-weight);
+          line-height: var(--paragraph-line-height);
+          font-family: var(--font-family);
+          color: var(--text-color-secondary);
+
+          overflow: hidden;
+          display: -webkit-box;
+          -webkit-line-clamp: 4;
+          -webkit-box-orient: vertical;
+        }
+      }
+    }
+  }
+}
+
+.advertising {
+  width: 100%;
+
+  padding-block: 2rem;
+}
+
+#more {
+  border-top: 1px solid var(--stroke-color);
+  padding-top: 0.75rem;
+  padding-bottom: 5rem;
+
+  & header {
+    justify-content: space-between;
+
+    border: none;
+    padding-bottom: 1.5rem;
+
+    font-family: var(--font-family);
+    font-size: var(--heading3-size);
+    line-height: var(--span-line-height);
+    font-weight: var(--span-weight);
+    color: var(--text-color-secondary);
+
+    & h3 {
+      font-family: var(--font-family);
+      font-size: var(--heading3-size);
+      line-height: var(--span-line-height);
+      font-weight: var(--span-weight);
+      color: var(--text-color-secondary);
+    }
+
+    & > div {
+      & svg {
+        padding-left: 0.25rem;
+        width: 1rem;
+        height: 1rem;
+
+        padding-top: 0.25rem;
+      }
+
+      & :hover {
+        color: var(--brand-color-light);
+      }
+    }
+  }
+
+  & article {
+    gap: 0.9375rem;
+
+    & img {
+      width: 4.5rem;
+      height: 4.5rem;
+    }
+
+    & h3 {
+      font-size: var(--heading3-size);
+      font-weight: var(--heading3-weight);
+      line-height: var(--heading3-line-height);
+      color: var(--text-color-primary);
+
+      padding-top: 0.5rem;
+
+      overflow: hidden;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+    }
+  }
+}
+
 @media (width >= 80em) {
   #featured {
     padding-block: 2.5rem 5rem;
@@ -118,5 +349,94 @@
     & .mob-only {
       display: none;
     }
+  }
+
+  #weekly {
+    padding-block: 0.75rem 6.5rem;
+    & > div {
+      flex-direction: row;
+      gap: 1rem;
+
+      justify-content: space-between;
+
+      & img {
+        width: 100%;
+        height: 10rem;
+      }
+    }
+
+    & .mob-only {
+      display: none;
+    }
+  }
+
+  #ia {
+    border-top: 1px solid var(--stroke-color);
+    padding-top: 0.75rem;
+
+    & header {
+      justify-content: space-between;
+
+      border: none;
+      padding-bottom: 1.5rem;
+
+      font-family: var(--font-family);
+      font-size: var(--heading3-size);
+      line-height: var(--span-line-height);
+      font-weight: var(--span-weight);
+      color: var(--text-color-secondary);
+
+      & h3 {
+        font-family: var(--font-family);
+        font-size: var(--heading3-size);
+        line-height: var(--span-line-height);
+        font-weight: var(--span-weight);
+        color: var(--text-color-secondary);
+      }
+
+      & > div {
+        & svg {
+          padding-left: 0.25rem;
+          width: 1rem;
+          height: 1rem;
+
+          padding-top: 0.25rem;
+        }
+
+        & :hover {
+          color: var(--brand-color-light);
+        }
+      }
+    }
+
+    & .box {
+      & article {
+        width: 43.5rem;
+
+        & img {
+          position: relative;
+
+          width: 11rem;
+          height: 11rem;
+
+          padding-left: 1rem;
+        }
+
+        & .right {
+          padding-left: 0;
+        }
+      }
+    }
+  }
+
+  .advertising {
+    padding-block: 0 2rem;
+  }
+
+  #sections {
+    display: flex;
+    flex-wrap: nowrap;
+
+    gap: 2rem;
   }
 }

@@ -48,6 +48,8 @@
 }
 
 .tag {
+  display: inline-block;
+
   padding: 0.25rem 0.5rem;
 
   border-radius: 0.25rem;
@@ -58,6 +60,10 @@
   letter-spacing: 0.04em;
   text-transform: uppercase;
   color: var(--text-colot-primary);
+}
+
+.column {
+  flex-direction: column;
 }
 
 @media (width >= 80em) {
